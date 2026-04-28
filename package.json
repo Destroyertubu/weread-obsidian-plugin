@@ -1,0 +1,36 @@
+{
+  "name": "weread-obsidian-plugin",
+  "version": "1.0.0",
+  "description": "微信读书笔记同步到 Obsidian — 支持划线、想法、书评、阅读统计，带 Sync-block 保护和模板实时预览",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "dev:cp": "node scripts/copy-to-vault.mjs watch",
+    "build": "node esbuild.config.mjs production && node scripts/copy-to-vault.mjs",
+    "build:prod": "node esbuild.config.mjs production",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "echo 'lint not configured yet'",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "weread",
+    "微信读书"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.7.0",
+    "tslib": "^2.6.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.5"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.9"
+  }
+}

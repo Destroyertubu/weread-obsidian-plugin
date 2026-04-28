@@ -1,0 +1,11 @@
+{
+  "id": "weread-obsidian",
+  "name": "微信读书同步",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "将微信读书的划线、想法、书评、阅读统计同步到 Obsidian Vault。支持 Sync-block 保护、模板实时预览、阅读热力图、反封号限速。",
+  "author": "riemann",
+  "authorUrl": "https://github.com/riemann",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}

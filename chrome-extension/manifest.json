@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "微信读书 Cookie 助手",
+  "version": "1.0.0",
+  "description": "自动将微信读书的 Cookie 发送到 Obsidian 插件",
+  "permissions": ["cookies", "storage", "notifications"],
+  "host_permissions": [
+    "https://weread.qq.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "微信读书 Cookie 助手"
+  },
+  "icons": {
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  }
+}
