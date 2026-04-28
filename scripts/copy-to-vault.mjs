@@ -16,7 +16,8 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const PROJECT_ROOT = path.resolve(__dirname, "..");
 
-const VAULT_PLUGIN_DIR = "/Users/riemann/Documents/Luck Designer/.obsidian/plugins/weread-obsidian";
+const VAULT_PLUGIN_DIR = process.env.VAULT_PLUGIN_DIR
+  || path.join(process.env.HOME || "~", "Documents/Obsidian/.obsidian/plugins/weread-obsidian");
 
 const FILES_TO_COPY = ["main.js", "manifest.json", "styles.css"];
 
